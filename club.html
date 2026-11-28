@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4a1020">
+    <meta name="description" content="Join the Camilio Club for coffee rewards, member-only offers, and first access to new drinks.">
+    <title>Camilio Club | Camilio Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="club.css">
+</head>
+<body>
+    <header class="head-bar">
+        <nav class="head" aria-label="Main navigation">
+            <a href="index.html" aria-label="Camilio Coffee home">
+                <img src="Camilio Coffee.png" class="Name" alt="Camilio Coffee">
+            </a>
+            <a href="menu.html" class="side-link">Menu</a>
+            <a href="Story.html" class="side-link">Our Story</a>
+            <a href="club.html" class="side-link" aria-current="page">Camilio Club</a>
+        </nav>
+    </header>
+
+    <main class="club-page">
+        <section class="club-hero" aria-labelledby="club-heading">
+            <div class="club-hero__content">
+                <p class="club-hero__eyebrow">Camilio Club</p>
+                <h1 id="club-heading">Good coffee.<br><em>Better perks.</em></h1>
+                <p class="club-hero__intro">Make every coffee run feel more rewarding. Members enjoy little extras, fresh discoveries, and a welcome that feels like yours.</p>
+
+                <form class="club-form" action="#" aria-label="Join the Camilio Club">
+                    <label class="sr-only" for="club-email">Email address</label>
+                    <input id="club-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+                    <button type="submit">Join the club <span aria-hidden="true">&rarr;</span></button>
+                </form>
+                <p class="club-form__note">Free to join. Unsubscribe anytime.</p>
+            </div>
+
+            <div class="club-hero__visual" aria-hidden="true">
+                <span class="club-hero__ring club-hero__ring--outer"></span>
+                <span class="club-hero__ring club-hero__ring--inner"></span>
+                <div class="club-hero__image">
+                    <img src="02_latte.png" alt="">
+                </div>
+                <div class="club-hero__badge">
+                    <span>Members save</span>
+                    <strong>10%</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="club-benefits" aria-labelledby="benefits-heading">
+            <div class="club-benefits__heading">
+                <p>Made for regulars</p>
+                <h2 id="benefits-heading">A little extra in every cup</h2>
+            </div>
+
+            <div class="benefit-grid">
+                <article class="benefit-card">
+                    <span class="benefit-card__number">01</span>
+                    <h3>Birthday treat</h3>
+                    <p>Celebrate your day with a complimentary drink on us.</p>
+                </article>
+                <article class="benefit-card">
+                    <span class="benefit-card__number">02</span>
+                    <h3>Member-only offers</h3>
+                    <p>Enjoy special savings and seasonal treats made just for members.</p>
+                </article>
+                <article class="benefit-card">
+                    <span class="benefit-card__number">03</span>
+                    <h3>First taste</h3>
+                    <p>Be first to hear about new drinks, coffees, and cafe events.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="site-footer__brand">
+                <img src="Camilio Coffee.png" alt="Camilio Coffee">
+                <p>Thoughtfully brewed. Warmly served.</p>
+            </div>
+            <nav class="site-footer__links" aria-label="Footer navigation">
+                <a href="menu.html">Menu</a>
+                <a href="Story.html">Our Story</a>
+                <a href="club.html">Camilio Club</a>
+            </nav>
+            <div class="site-footer__meta">
+                <p>Daily <span>7:00 AM - 10:00 PM</span></p>
+                <p>&copy; 2026 Camilio Coffee</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector(".club-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const button = this.querySelector("button");
+            button.textContent = "You're on the list";
+            button.disabled = true;
+        });
+    </script>
+</body>
+</html>

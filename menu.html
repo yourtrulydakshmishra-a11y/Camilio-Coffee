@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4a1020">
+    <meta name="description" content="Explore the Camilio Coffee menu, from classic espresso to refreshing iced coffee.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <title>Our Menu | Camilio Coffee</title>
+</head>
+<body>
+    <!-- Site header and navigation links -->
+    <header class="head-bar">
+        <nav class="head" aria-label="Main navigation">
+            <a href="index.html" aria-label="Camilio Coffee home">
+                <img src="Camilio Coffee.png" class="Name" alt="Camilio Coffee">
+            </a>
+            <a href="menu.html" class="side-link" aria-current="page">Menu</a>
+            <a href="Story.html" class="side-link">Our Story</a>
+            <a href="club.html" class="side-link">Camilio Club</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section introduces the coffee menu -->
+        <section class="menu-hero" aria-labelledby="menu-heading">
+            <p class="menu-hero__eyebrow">A little ritual, a lot of love</p>
+            <h1 id="menu-heading">Find your<br> perfect cup.</h1>
+            <p class="menu-hero__intro">From a bold first espresso to a slow afternoon latte, there's a Camilio favorite waiting for you.</p>
+            <a class="menu-hero__link" href="#coffee-menu">Explore the menu <span aria-hidden="true">&darr;</span></a>
+            <span class="menu-hero__orb menu-hero__orb--one" aria-hidden="true"></span>
+            <span class="menu-hero__orb menu-hero__orb--two" aria-hidden="true"></span>
+        </section>
+
+        <!-- Menu section lists each coffee with its image, description, and price -->
+        <section class="coffee-menu" id="coffee-menu" aria-labelledby="coffee-menu-heading">
+            <div class="coffee-menu__heading">
+                <p class="section-eyebrow">Brewed for your moment</p>
+                <h2 id="coffee-menu-heading">The coffee menu</h2>
+                <p>Made fresh, served with care.</p>
+            </div>
+
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="01_espresso.png" alt="Freshly pulled espresso"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Espresso</h3><span>&#8377; 120</span></div><p>A bold shot of rich, intense coffee.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="02_latte.png" alt="Smooth milk latte"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Latte</h3><span>&#8377; 190</span></div><p>Espresso with steamed milk and a soft layer of foam.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="03_cappuccino.png" alt="Cappuccino with airy foam"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Cappuccino</h3><span>&#8377; 180</span></div><p>Espresso, steamed milk, and a cloud of milk foam.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="04_black_coffee.png" alt="Classic black coffee"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Black Coffee</h3><span>&#8377; 140</span></div><p>Strong brewed coffee with a smooth, classic flavor.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="05_mocha.png" alt="Chocolate mocha topped with cream"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Mocha</h3><span>&#8377; 210</span></div><p>Espresso and chocolate blended with steamed milk.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="06_macchiato.png" alt="Espresso macchiato"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Macchiato</h3><span>&#8377; 160</span></div><p>Espresso marked with a small dollop of milk foam.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="07_latte_art.png" alt="Latte finished with delicate latte art"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Latte Art</h3><span>&#8377; 220</span></div><p>Velvety textured milk poured into a latte art design.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="08_caramel_latte.png" alt="Caramel latte with a sweet drizzle"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Caramel Latte</h3><span>&#8377; 220</span></div><p>Espresso, steamed milk, and a sweet caramel drizzle.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="09_flat_white.png" alt="Flat white with velvety microfoam"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Flat White</h3><span>&#8377; 190</span></div><p>Espresso blended with smooth, velvety microfoam.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="10_pour_over.png" alt="Carefully prepared pour-over coffee"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Pour Over</h3><span>&#8377; 200</span></div><p>Fresh coffee brewed slowly, one pour at a time.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="11_iced_coffee.png" alt="Iced coffee served over ice"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Iced Coffee</h3><span>&#8377; 170</span></div><p>Chilled brewed coffee, poured over ice.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="12_cafe_au_lait.png" alt="Cafe au lait with warm milk"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Cafe au Lait</h3><span>&#8377; 160</span></div><p>Strong brewed coffee softened with warm steamed milk.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="13_irish_coffee.png" alt="Irish coffee topped with whipped cream"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Irish Coffee</h3><span>&#8377; 280</span></div><p>Hot coffee with Irish whiskey, sugar, and cream.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="14_affogato.png" alt="Vanilla ice cream topped with espresso"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Affogato</h3><span>&#8377; 220</span></div><p>Hot espresso poured over a scoop of vanilla ice cream.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="15_iced_latte.png" alt="Iced latte with milk and espresso"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Iced Latte</h3><span>&#8377; 200</span></div><p>Espresso poured over ice and mixed with cold milk.</p></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-card__image"><img src="16_turkish_coffee.png" alt="Traditional Turkish coffee"></div>
+                    <div class="menu-card__details"><div class="menu-card__title"><h3>Turkish Coffee</h3><span>&#8377; 170</span></div><p>Fine coffee grounds simmered slowly until frothy.</p></div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="site-footer__brand">
+                <img src="Camilio Coffee.png" alt="Camilio Coffee">
+                <p>Thoughtfully brewed. Warmly served.</p>
+            </div>
+            <nav class="site-footer__links" aria-label="Footer navigation">
+                <a href="menu.html">Menu</a>
+                <a href="Story.html">Our Story</a>
+                <a href="club.html">Camilio Club</a>
+            </nav>
+            <div class="site-footer__meta">
+                <p>Daily <span>7:00 AM - 10:00 PM</span></p>
+                <p>&copy; 2026 Camilio Coffee</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

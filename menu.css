@@ -1,0 +1,357 @@
+/* Shared menu-page colors */
+:root{
+    color-scheme: light;
+    --menu-cream: #fff8ef;
+    --menu-paper: #fffdf9;
+    --menu-ink: #33201b;
+    --menu-coffee: #6f1830;
+    --menu-caramel: #a87545;
+    --menu-line: #eadbca;
+}
+
+/* Smooth scrolling for the menu jump link */
+html{
+    scroll-behavior: smooth;
+}
+
+/* Introductory banner at the top of the menu page */
+.menu-hero{
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: 480px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: min(1280px, calc(100% - 48px));
+    margin: 28px auto 0;
+    padding: clamp(44px, 8vw, 96px);
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: 30px;
+    background:
+        radial-gradient(ellipse at 82% 18%, #d9a86c55, transparent 34%),
+        linear-gradient(120deg, #33201b 0%, #571b2b 55%, #6f1830 100%);
+    color: var(--menu-cream);
+}
+
+/* Hero labels, headline, and intro copy */
+.menu-hero__eyebrow,
+.section-eyebrow{
+    margin: 0 0 18px;
+    color: #e7c59d;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.menu-hero h1{
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(3.2rem, 8vw, 6.8rem);
+    font-weight: 500;
+    letter-spacing: -0.06em;
+    line-height: 0.98;
+}
+
+.menu-hero__intro{
+    position: relative;
+    z-index: 1;
+    max-width: 440px;
+    margin: 24px 0 0;
+    color: #fff8efdd;
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    line-height: 1.7;
+}
+
+/* Link that jumps to the coffee list */
+.menu-hero__link{
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #e7c59d;
+    color: var(--menu-cream);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu-hero__link:hover{
+    color: #e7c59d;
+}
+
+.menu-hero__link:focus-visible,
+.menu-note a:focus-visible{
+    outline: 2px solid #e7c59d;
+    outline-offset: 5px;
+}
+
+/* Decorative circles in the hero banner */
+.menu-hero__orb{
+    position: absolute;
+    z-index: -1;
+    display: block;
+    border: 1px solid #fff8ef2a;
+    border-radius: 50%;
+}
+
+.menu-hero__orb--one{
+    top: 50%;
+    right: -100px;
+    width: min(44vw, 540px);
+    aspect-ratio: 1;
+    transform: translateY(-50%);
+    box-shadow: 0 0 0 28px #fff8ef08, 0 0 0 60px #fff8ef06;
+}
+
+.menu-hero__orb--two{
+    top: 50%;
+    right: 7%;
+    width: min(27vw, 330px);
+    aspect-ratio: 1;
+    transform: translateY(-50%);
+    background: radial-gradient(circle at 35% 30%, #d9a86c44, #6f183033 65%, transparent 66%);
+}
+
+/* Coffee menu section layout and heading */
+.coffee-menu{
+    width: min(1280px, calc(100% - 48px));
+    margin: clamp(72px, 10vw, 120px) auto;
+}
+
+.coffee-menu__heading{
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.coffee-menu__heading .section-eyebrow{
+    margin-bottom: 10px;
+    color: var(--menu-caramel);
+}
+
+.coffee-menu__heading h2{
+    margin: 0;
+    color: var(--menu-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+}
+
+.coffee-menu__heading > p:last-child{
+    margin: 12px 0 0;
+    color: #705c50;
+    line-height: 1.6;
+}
+
+/* Grid and card styling for the coffee items */
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.menu-card{
+    overflow: hidden;
+    border: 1px solid var(--menu-line);
+    border-radius: 16px;
+    background: var(--menu-paper);
+    box-shadow: 0 8px 24px #3b211c0a;
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.menu-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px #3b211c18;
+}
+
+.menu-card__image{
+    overflow: hidden;
+    background: #f3e7d9;
+}
+
+.menu-card__image img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.25 / 1;
+    object-fit: cover;
+    transition: transform 350ms ease;
+}
+
+.menu-card:hover .menu-card__image img{
+    transform: scale(1.05);
+}
+
+.menu-card__details{
+    padding: 18px 18px 20px;
+}
+
+.menu-card__title{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.menu-card__title h3{
+    margin: 0;
+    color: var(--menu-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.18rem;
+    font-weight: 600;
+}
+
+.menu-card__title span{
+    flex: 0 0 auto;
+    color: var(--menu-coffee);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.menu-card__details p{
+    margin: 9px 0 0;
+    color: #705c50;
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+/* Closing message and link below the coffee list */
+.menu-note{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: min(1280px, calc(100% - 48px));
+    margin: 0 auto clamp(64px, 9vw, 108px);
+    padding: clamp(24px, 4vw, 42px) clamp(24px, 5vw, 56px);
+    box-sizing: border-box;
+    border-radius: 18px;
+    background: #f4e2d9;
+    color: var(--menu-coffee);
+}
+
+.menu-note > span{
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.menu-note a{
+    flex: 0 0 auto;
+    color: var(--menu-coffee);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu-note a span{
+    padding-left: 6px;
+}
+
+/* Tablet layout: show three coffee cards per row */
+@media (max-width: 1000px){
+    .menu-grid{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .menu-hero__orb--one{
+        right: -180px;
+        width: 520px;
+    }
+}
+
+/* Mobile layout: stack the hero and show two coffee cards per row */
+@media (max-width: 700px){
+    .menu-hero{
+        width: calc(100% - 32px);
+        min-height: 430px;
+        margin-top: 18px;
+        padding: 44px 28px;
+        border-radius: 22px;
+    }
+
+    .menu-hero__orb--one{
+        top: auto;
+        right: -150px;
+        bottom: -180px;
+        width: 400px;
+        transform: none;
+    }
+
+    .menu-hero__orb--two{
+        top: auto;
+        right: 5%;
+        bottom: -75px;
+        width: 250px;
+        transform: none;
+    }
+
+    .coffee-menu,
+    .menu-note{
+        width: calc(100% - 32px);
+    }
+
+    .coffee-menu{
+        margin: 68px auto;
+    }
+
+    .menu-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .menu-card__details{
+        padding: 14px 13px 16px;
+    }
+
+    .menu-card__title{
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .menu-card__title h3{
+        font-size: 1.05rem;
+    }
+
+    .menu-card__details p{
+        font-size: 0.85rem;
+    }
+
+    .menu-note{
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* Very narrow phones: show one coffee card per row */
+@media (max-width: 380px){
+    .menu-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card__title{
+        align-items: baseline;
+        flex-direction: row;
+    }
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after{
+        transition-duration: 0.01ms !important;
+    }
+}
